@@ -22,6 +22,8 @@ I also helped design the main chassis of the drone, which I decided to divide in
 
 NX CAD Model:
 
+<img src="images/Screenshot 2026-12-21 164650.png" alt="3d printed drone — image 1" width="429">
+
 **Results (In Progress):**
 
 Currently, there have been some issues with soldering some of the electronics together, but this will be resolved within the next few days. The main structural assembly of the drone is mostly complete (CAD design and 3D printing were completed ahead of time). Most of the wiring has been completed; interfaces between the motors, ESC, and flight computer are largely complete, and it is the main flight computer → Arduino Nano interface that is being fixed.
