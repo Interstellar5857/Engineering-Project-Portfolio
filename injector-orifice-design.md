@@ -14,14 +14,14 @@ I went about designing the orifice configuration by first identifying target ass
 
 My methodology for finding allowable orifice areas and sizing the RP annulus came from using the TMR, continuity, and incompressible flow equations. The formulation is listed below:
 
-$$
+```math
 \mathrm{TMR}
 =
 \frac{\dot{m}_{\mathrm{LOX}}V_{\mathrm{LOX}}}
 {\dot{m}_{\mathrm{RP}}V_{\mathrm{RP}}}
-$$
+```
 
-$$
+```math
 V_{\mathrm{LOX}}
 =
 \frac{\mathrm{TMR}\,\dot{m}_{\mathrm{RP}}V_{\mathrm{RP}}}
@@ -29,15 +29,15 @@ V_{\mathrm{LOX}}
 =
 \frac{\mathrm{TMR}\,\dot{m}_{\mathrm{RP}}^{2}}
 {\dot{m}_{\mathrm{LOX}}\rho_{\mathrm{RP}}A_{\mathrm{RP}}}
-$$
+```
 
-$$
+```math
 \dot{m}_{\mathrm{LOX}}
 =
 \rho_{\mathrm{LOX}}A_{\mathrm{LOX}}V_{\mathrm{LOX}}
-$$
+```
 
-$$
+```math
 A_{\mathrm{LOX}}
 =
 \frac{\dot{m}_{\mathrm{LOX}}}
@@ -45,24 +45,24 @@ A_{\mathrm{LOX}}
 =
 \frac{\dot{m}_{\mathrm{LOX}}^{2}\rho_{\mathrm{RP}}A_{\mathrm{RP}}}
 {\mathrm{TMR}\,\rho_{\mathrm{LOX}}\dot{m}_{\mathrm{RP}}^{2}}
-$$
+```
 
-$$
+```math
 \dot{m}
 =
 C_d A\sqrt{2\rho\Delta P}
-$$
+```
 
-$$
+```math
 \dot{m}_{\mathrm{LOX}}
 =
 C_d
 \frac{\dot{m}_{\mathrm{LOX}}^{2}\rho_{\mathrm{RP}}A_{\mathrm{RP}}}
 {\mathrm{TMR}\,\rho_{\mathrm{LOX}}\dot{m}_{\mathrm{RP}}^{2}}
 \sqrt{2\rho_{\mathrm{LOX}}\Delta P}
-$$
+```
 
-$$
+```math
 1
 =
 \frac{
@@ -71,9 +71,9 @@ C_d\,\mathrm{MR}\,\rho_{\mathrm{RP}}A_{\mathrm{RP}}
 }{
 \mathrm{TMR}\,\rho_{\mathrm{LOX}}\dot{m}_{\mathrm{RP}}
 }
-$$
+```
 
-$$
+```math
 C_d
 =
 \frac{\mathrm{TMR}}{\sqrt{2}}
@@ -82,7 +82,7 @@ C_d
 }{
 \mathrm{MR}\,\rho_{\mathrm{RP}}A_{\mathrm{RP}}\sqrt{\Delta P}
 }
-$$
+```
 
 The equations allowed me to map the RP annulus area as a parameter for the Cd of the LOX orifices, and I wrote a python script that swept through RP annulus outer diameters until a nominal value was found to achieve a LOX orifice Cd of 0.7. The incompressible flow equations were then used to find RP stiffnesses. Initially, based on my lead’s feedback, I accounted for an assumed blockage factor of 0.7 and equal areas on our double-row orifice design, which yielded an orifice count and orifice dimensions (given by geometry).
 
