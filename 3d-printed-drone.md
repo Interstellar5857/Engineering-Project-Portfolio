@@ -27,7 +27,7 @@ NX CAD Model:
 Currently, there have been some issues with soldering some of the electronics together, but this will be resolved within the next few days. The main structural assembly of the drone is mostly complete (CAD design and 3D printing were completed ahead of time). Most of the wiring has been completed; interfaces between the motors, ESC, and flight computer are largely complete, and it is the main flight computer → Arduino Nano interface that is being fixed.
 
 Drone Image:
-
+<img src="images/Screenshot 2026-12-21 140156.png" alt="3d printed drone — image 2" width="444">
 **Next Steps**
 
 The next steps for the project include programming the guidance system and ensuring that it can fly reliably over many cycles. As the drone does not currently serve any main function (testbed), future iterations of these drones will utilize similar flight computers and software to perform tasks, further improving my subject matter knowledge.
